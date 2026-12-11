@@ -1,0 +1,60 @@
+[
+    {
+        "manifestVersion": 2,
+        "id": "opensubtitles-es",
+        "name": "OpenSubtitles ES",
+        "description": "Subtítulos en español desde OpenSubtitles",
+        "version": "1.0.9",
+        "type": "subtitle",
+        "accuracy": "medium",
+        "media": "sub",
+        "languages": [
+            "ES"
+        ],
+        "icon": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/icon.png",
+        "code": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/opensubtitles-es.js",
+        "update": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/index.json",
+        "url": "aHR0cHM6Ly9hcGkub3BlbnN1YnRpdGxlcy5jb20=",
+        "options": {
+            "apiKey": {
+                "type": "string",
+                "description": "g4e1lpxDoRxgwjyN0lP77Gl3FHWLKyIu",
+                "default": ""
+            },
+            "username": {
+                "type": "string",
+                "description": "drawtheomega",
+                "default": ""
+            },
+            "password": {
+                "type": "string",
+                "description": "manolaco010",
+                "default": ""
+            }
+        }
+    },
+    {
+        "manifestVersion": 2,
+        "id": "subdl-es",
+        "name": "SubDL ES",
+        "description": "Subtítulos en español desde SubDL",
+        "version": "1.0.2",
+        "type": "subtitle",
+        "accuracy": "medium",
+        "media": "sub",
+        "languages": [
+            "ES"
+        ],
+        "icon": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/icon.png",
+        "code": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/subdl-es.js",
+        "update": "https://raw.githubusercontent.com/Zafront/hayase-subs-es/main/index.json",
+        "url": "aHR0cHM6Ly9hcGkuc3ViZGwuY29t",
+        "options": {
+            "apiKey": {
+                "type": "string",
+                "description": "subdl_ub7j3rocKuS5x3PCE6U6aaVzLZyjjy-yMrBIGqnYqAk",
+                "default": ""
+            }
+        }
+    }
+]
